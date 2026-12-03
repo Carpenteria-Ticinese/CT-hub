@@ -13,9 +13,9 @@
 (function(){var t="light";try{var v=localStorage.getItem("ct_hub_theme");if(v==="grafite"||v==="scuro")t="dark";}catch(e){}
 document.documentElement.setAttribute("data-theme",t);})();
 </script>
-<link rel="manifest" href="manifest.json?v=8" />
-<link rel="icon" type="image/png" sizes="32x32" href="icone/icona-32.png?v=8" />
-<link rel="apple-touch-icon" href="icone/icona-180.png?v=8" />
+<link rel="manifest" href="manifest.json?v=9" />
+<link rel="icon" type="image/png" sizes="32x32" href="icone/icona-32.png?v=9" />
+<link rel="apple-touch-icon" href="icone/icona-180.png?v=9" />
 <style>
 /* =========================================================================
    HUB — pagina che apre tutte le app
@@ -201,7 +201,7 @@ body{
       ]
     },
     {
-      id:"rubrica", emoji:"📇", name:"Rubrica", color:"#6a3fa0", old:"anagrafiche anagrafica rubrica ct rubrica",
+      id:"rubrica", emoji:"📇", name:"Anagrafiche", color:"#6a3fa0", old:"anagrafiche anagrafica rubrica ct rubrica",
       desc:"Commesse · Persone · Contatti",
       url:"https://carpenteria-ticinese.github.io/CT-rubrica/",
       status:"ok", statusLabel:"Online",
@@ -307,7 +307,7 @@ body{
   <div class="foot">
     La ricerca lavora <b>in locale</b> e apre l’app giusta — non legge i tuoi dati.<br>
     Fatture: si scrivono in Contabilità.
-    <span class="ver">versione 8</span>
+    <span class="ver">versione 9</span>
   </div>
 
 </div>
@@ -513,6 +513,6 @@ APPS.forEach(a=>{
 
 if(!("ontouchstart" in window)) $("q").focus();
 </script>
-<script src="aggiorna.js?v=8" data-versione="8"></script>
+<script src="aggiorna.js?v=9" data-versione="9"></script>
 </body>
 </html>
